@@ -236,6 +236,7 @@ Sr2Bridge4582 | hello from onionland | 14BD562253C0BDE3B80F4E6F6BECE149F3BC2B39 
 Unnamed | fytch.74@ya.ru | 14BD9F899330CC841090D01B3FF8C89505DC3275 | N/A |  | 
 OpenHilbertHotel | 0xC0DA06642F14295E9E021DD1F8547A9AB32E897D jma <jma AT mbuf dot net> | 14C07819FDC0684C426659B37AB353BDE284EB1C | settings | webtunnel | 
 Torware | nobody@example.com | 14CB0D9494A7BA12F2E62EB6123922F0E63F90F8 | settings | obfs4 | 
+PickANickname | address@email.com | 14FB6E40A004CA75C007FC5B2551E1AC07AF839C | N/A | obfs4 | 
 apps2srv | apps2srv-tor@syring.name | 14FC3FF9BCC76F3C23DE8CA59017819125E3F6D6 | settings | obfs3, obfs4 | 
 DockerObfs4Bridge | tor@opentree.cz | 14FFD42347983C61ADC4DA2B3DA025FAAE1BEF06 | email | obfs4 | 
 IREADTHEDOCS | N/A | 150C7CD46A2F926CC06A54D5C0A1B8108738DFB8 | email | obfs4 | 
@@ -307,6 +308,7 @@ BlackWidow | tor@spidersecurity.services | 194104555AA4124DA03080D8918A39AC30ACE
 Hangover | <luke@woollysheep.net> | 19411C828CF38344F6C45D040909358E2C956B59 | reserved | obfs4 | 
 fartGobbler666 | gregorydwarner@gmail.com | 194D4C9E86CDD97663C31E8E0E72CD4DC1194BAB | telegram | obfs4 | 
 Bridge | you@example.com | 195D2F44BD83EA3A8A3A932799AF359D95E7B6E1 | none | obfs4 | 
+Unnamed | deployer@thevault-thesis | 1969503840017BD96D5C4E10E18C792219678615 | N/A |  | 
 GermancraftTunnel | knight AT germancraft DOT net | 1970D943C369FE7D50DAAFD7620931481D223456 | settings | webtunnel | 
 PI2Mikro148 | toroperator_waw@proton.me | 198A91C688D9D57633F9162640B5294C06A61827 | https | obfs4 | 
 CIAbridge | tor-relay[]dalecloud.ch | 19A2B7C8A102495ADD4EBF570AB5DD59E8835738 | settings | obfs4 | 
@@ -683,7 +685,6 @@ ki | N/A | 326663F07250F17D71B887519BE068E9E7548E5D | N/A |  |
 WhatsInTheBox2345 | 0xD0F421BEFF2B7AAD0AFB1900F026C5EF7FDD7677 f19.4jbg3@proton.me | 326C02A87F6FE51273AB8567BAE5486AB13A0854 | settings | obfs4 | 
 Sr2Bridge4585 | hello from onionland | 3282B8AECDAD5533E29CE256FC83C0099DC24451 | N/A | obfs4 | 
 WTBrxMp6m6brSw | op@cryformercy.com | 329B3D101AF980FDB2DBF4D6C9BAB9A982451369 | settings | webtunnel | 
-ki | N/A | 32AE4D832F8DB22C735F974C5E2911CE2FAF25F8 | N/A |  | 
 WT6ed10e7993 | private-operator | 32AEE850290AD8B7F37A3B8877FC4256F7DA916B | none | webtunnel | 
 Oresund | info@zettlr.com | 32B0AFBE0518335A6953B49E6F4E1B8DEC939179 | telegram | obfs4 | 
 Unnamed | tor.w8c4a@passinbox.com | 32CC99947967EEB1999A73E955B32D713E91CBF9 | settings | obfs4 | 
@@ -716,6 +717,7 @@ JamesTaggart | James <president@taggarttranscontinental.com> | 34BC137B2357B9B1B
 UjiBashiBridge | junk+tor_relay@humanize.me | 34D1B5D581F77CEDE3CBAE71FE3F0A9B0E474AB3 | https | obfs4 | 
 Sr2Bridge4585 | hello from onionland | 34DE3F17485A0D688BB8AC837B696DF9D1351EE7 | N/A | obfs4 | 
 Unnamed | floede@protonmail.com | 34DE5B32F46D02292FB50D241BF1F9AD83613C0B | settings |  | ru
+frimaine | alive.yard2824@fastmail.com | 34E1E35BB6499DCCA23AF13B1C7EF5112E26FB99 | N/A | obfs4 | 
 BarnabasPrag | kafka-tor@protonmail.com | 34E87712B850208BB2692F37EA2844802AFD69C7 | settings | obfs4 | 
 Unnamed | N/A | 34E921B100863F7BDD082414C15A03F1D5D61E35 | https | obfs4, webtunnel | 
 WatchdogBridge | e-m-a-i-l@gmx.com | 34EEF7934A556066168C6A2AF84E7A6F1D51C149 | N/A | obfs4 | 
@@ -796,7 +798,7 @@ t7 | <bert@phonk.net> | 3A7CBA585108DC4A9F3267C4F1CE601D248E9002 | N/A | obfs4 |
 letsdoitHD1st | letsdoit <letsdoit@gmx-topmail.de> | 3A976007CABC490688C395969167561C92375500 | settings | obfs4 | ru
 Sr2Bridge4582 | hello from onionland | 3A9E4608325D701E5C02B17A56C4F3719079D861 | none | obfs4 | 
 VoidlyBridge07 | voidly-bridge <admin@voidly.ai> | 3AAC3D2A66AEFB8908445426063ACB2B361C4FD3 | https | obfs4 | 
-WTBrdxVZgDVtcH | tor@nrk.one | 3AB4DBA5A0DD8864DDC6C2D1022E72DF1207B9F6 | email |  | 
+WTBrdxVZgDVtcH | tor@nrk.one | 3AB4DBA5A0DD8864DDC6C2D1022E72DF1207B9F6 | email | webtunnel | 
 Sr2Bridge4583 | hello from onionland | 3AC77FD43FE70CFB23227E274F68A3203CDFD23E | N/A | obfs4 | 
 bauruine | email:abuse[]tuxli.org pgp:32A1621FC5290921D720940187AC9FC1F2BCCB30 url:https://tuxli.org/ proof:uri-rsa ciissversion:2 xmr:831DfP9tnwa8LWpNGrnL8k4TAdMghuNM21jwrvSPjvW5FM3sBP1f7cBJzVXu6QsFCVYpoL3rniV193dq7Dc2bPsf6MC5y9x btc:bc1qavq0y6wunrwq5pyrr7dmny4a4tm4yswe2y3gv9 | 3AC7A6AF5C6258F97240D2217BDD6596F5B04D96 | lox | obfs4 | 
 bridge09 | Artikel10 url:artikel10.org email:info[]artikel10.org abuse:abuse[]artikel10.org gpg:401C81D432FBAD2CEEB0FA145A7563B99D808815 proof:uri-rsa ciissversion:2 | 3AD2D93ABB46FF660037F2E423D71638D1F440E9 | telegram | obfs4 | 
@@ -838,6 +840,7 @@ DockerObfs4Bridge | tor@jbenger.fastmail.com | 3D8EF26F09051196DE5A6883958CD900F
 zombidevwin1bridge | admin@tor.zombidev.me | 3DA94FEA8BC23A63AB50BF5040D654B5C389EB5A | email | obfs4 | 
 ForPrivacyNETbr30 | identity:https://keyoxide.org/admin@for-privacy.net email:admin@for-privacy.net pgp:9A2AAD5A0DEF92D9DFE5442A58226EF514943B94 abuse:abuse@for-privacy.net url:for-privacy.net proof:dns-rsa btc:donate.for-privacy.net xmr:donate.for-privacy.net ciissversion:2 | 3DC471DD7E463FE693F1012C132ECBCA958B307F | settings | obfs4 | 
 Unnamed | N/A | 3DD515F8772199A5D32D30D740C3B48207B9BE5E | settings |  | 
+FastnerBridge1 | Jason-Marshall Fastner <jasonfastner@protonmail.com> | 3DEE1F8E59795A9818248693E8D92F3551B3D3C1 | N/A | obfs4 | 
 DockerObfs4Bridge | gavinallen at protonmail dot com | 3E00D7CE097F33E2293152C51927A054318B2E47 | settings | obfs4 | 
 Lon6 | gus@riseup.net | 3E02FF4E5B7826D8D100B33EBE61D6F5135BFF28 | N/A | webtunnel | 
 Chalamov | <athena202202 AT gmail dot com> | 3E2407FA2FCBF0CE5705E2EDDF6BCF7BBC4081DE | https | obfs4 | 
@@ -956,7 +959,6 @@ Hestia | contact(at)relayinbox(dot)net | 45EC3C65FF461214DA681E70841DF0AA2890791
 whiskey02 | 0xa1@mailbox.org | 45F093913C7DAC464697E6AAE7A5244A9D2D5BBB | settings | webtunnel | 
 VeritasGhost | admin@vpnpro89.com | 4601AB7E5F4918EA4D071058B8B711E7C77DA876 | email | obfs4 | 
 OldTinWT | ngnix.debug745@passmail.com | 460B208A203678007C5F76411C03A5C9B94511E0 | none | webtunnel | 
-ki | N/A | 46122CF0525A51260227DE6D7D86438D9729C8E0 | N/A |  | 
 DockerObfs4Bridge | tix05102@laoia.com | 461C5E7405B042B05189CC7D708C3B76B9CD2212 | email | obfs4 | 
 WebTunnelBr | random@email.com | 4643D2E961A00359AD58A84F5DFEFD0D5E17ADA3 | settings | webtunnel | 
 lemonbridge | lucaskunzpedroso@gmail.com | 464D97AA4A1B9BCA7F1CAEF7B17FD1165F4E1888 | email | obfs4 | 
@@ -1212,6 +1214,7 @@ MyServer | <address@email.com> | 598E622BB21A47D1AC5F779733791590C795446D | sett
 ForPrivacyNETbr22 | identity:https://keyoxide.org/admin@for-privacy.net email:admin@for-privacy.net pgp:9A2AAD5A0DEF92D9DFE5442A58226EF514943B94 abuse:abuse@for-privacy.net url:for-privacy.net proof:dns-rsa btc:donate.for-privacy.net xmr:donate.for-privacy.net ciissversion:2 | 599F229E5F163021F325B263B6ECE28E6C4DEEF2 | settings | obfs4 | 
 coffeeismtf | haiyanfurry@proton.me | 59AC134E8F6D28E3C6DCD3FFE6122552D5AC1E8E | none | obfs4 | 
 PiccadillyWebTunnel | cost-82993@mypacks.net | 59B6357421F5D11F78D039FDDBB438F1A1EBA86A | N/A | webtunnel | 
+PrivateBridge | N/A | 59CF3AF1206340924B604738CF1878527AEB88E2 | N/A | obfs4 | 
 MyPrivateBridge | N/A | 59D50D55B690BF126D713A552EB8E40D737AEFD0 | none | obfs4 | 
 hemulen | h3mul3n@proton.me | 59EE952CC8B8D99C155978B806D6C4BC247C285E | settings | obfs4 | 
 ki | N/A | 59F89435590CBAE6AA03A6DBB887714ED77594B4 | N/A |  | 
@@ -1261,7 +1264,6 @@ Unnamed | N/A | 5D403CF19DCD34587338654D20C66D78824960A2 | email |  |
 Cucumber | N/A | 5D73866C45BF4A0F4FA75D8A8F876B2340A60D0B | email | obfs4 | 
 Sr2Bridge4582 | hello from onionland | 5D904EDC2E2EF7B10729DB0871E34A5CEBDC54CA | N/A | obfs4 | 
 Unnamed | N/A | 5DC175979A08EB603723F57BD718BD9FF85C3543 | N/A | obfs4 | 
-Russia2Bridge | udalov.x@mail.ru | 5E20BBE924EB5AF4672E3CCDC4142A576B711409 | N/A | obfs4 | 
 TriplebitAR | url:https://www.triplebit.org mastodon:https://mstdn.plus/@triplebit email:relays[]triplebit.net trafficacct:unmetered proof:uri-rsa ciissversion:2 | 5E331068DE010ED8A56DA227FDE07824DA560535 | settings | webtunnel | 
 wildmoon707 | bad.flag3742@fastmail.com | 5E393AD2E26AE199F6E0F2E46C91083C58FF167F | settings | obfs4 | 
 Sr2Bridge4582 | hello from onionland | 5E42C678EEA92485C59D848C088AE9E0BA443B65 | N/A | obfs4 | 
@@ -1274,7 +1276,6 @@ incognitaAutobahn | contact-incognita@protonmail.com | 5F40871168FF4037DA1D70BDA
 xc111 | xc111<AT>proton<DOT>me | 5F6B1FE33AC2E7FE261C31765F4FA6C37CE54682 | settings | obfs4 | 
 DockerObfs4Bridge | torbridge.outweigh171@passmail.net | 5FEFBB2211A7F7FE3EB36197341BC1F380BCE6AA | telegram | obfs4 | 
 myAwesomeBridge | torbridgecontact.yso38w@simplelogin.co | 600BA279093A5CA88A9EB6B26293D1E6BA6B2C68 | https | obfs4 | 
-WebTunnelBridge | motorocool@gmail.com | 60A03094FE0FCBB916DFF37660CCE59BBBEE7AEB | N/A | webtunnel | 
 PrivacySvcsOBFS129 | <obfsprox@privacysvcs.net> | 60B89D07BB7B29189596BA028D8B98A326311684 | email | obfs4 | 
 relaisTest | N/A | 60C8CD63AD7C914797B4CAA15D2A37C1A8E57990 | email | obfs4 | 
 dimsum2 | gus@riseup.net | 60DE913C42B8D7BB34148092B5879374D9F409EA | settings | obfs4 | 
@@ -1610,7 +1611,6 @@ DockerObfs4Bridge | bamowen@bamowen.com | 7904B40E090A99625F2B024B338A86B8E6234A
 TriplebitAL | url:https://www.triplebit.org mastodon:https://mstdn.plus/@triplebit email:relays[]triplebit.net trafficacct:unmetered proof:uri-rsa ciissversion:2 | 790A4CD6D547AACED753ACF88CA24E312BA8AD77 | telegram | webtunnel | 
 hellowebtun3 | iliketorrelays@protonmail.ch url:pub-be6c349657984fa18e793514ebe2d7a8.r2.dev proof:uri-rsa ciissversion:2 | 7932F2463525D07734C863C4071D7795114B938F | email | obfs4 | 
 Tardis1000 | <anon.m1@kkk-web.de> | 7950528E913CAE5FCFE31C52C471D805C8B622D0 | telegram | obfs4 | 
-ki | N/A | 795D397F639CEF9D2289614BE39F499B1A2FA125 | N/A |  | 
 relay | none | 79D1288498DA2098000CBD8F5477270582387177 | settings | obfs4 | 
 mybridge01 | tor-bridge@example.com | 7A2C90CC45306AA68A6D5DC09B2329E04408A4A9 | none | obfs4 | 
 jervisbay | kevintwilliams@pm.me | 7A5272D797B8291F2E08D7A1DF83A74616CBD8D1 | reserved | obfs4 | 
@@ -1780,6 +1780,7 @@ bridge4 | torbridger@pm.me | 864D36B2C40FC08DBF62503D625A59EBDC9E5DD0 | email | 
 Sr2Bridge4585 | hello from onionland | 86582310696B6F55F86D076DC4FB4468CD325334 | N/A | obfs4 | 
 Sr2Bridge4583 | hello from onionland | 86604EA298E19E5E6D3091C25284E2B0CE1D2909 | N/A | obfs4 | 
 gnampf4i14 | email:toralf.foerster[]gmx.de gpg:1A376F994A9D026F13E24DCFC4EACDDE0076E94E abuse:abuse[]zwiebeltoralf.de url:https://zwiebeltoralf.de/ proof:uri-familyid-ed25519 ciissversion:3 | 86669AA3A79519BA188B7594814733FC9BC7095A | email | obfs4 | 
+Unnamed | deployer@thevault-thesis | 8688443F956667B8BDB7FE9ADF4D0D7A5F1450B3 | N/A |  | 
 DockerObfs4Bridge | 78945qw@gmail.com | 868A2D816333F51AFE093E83145F0B145EF2D6F7 | none | obfs4 | 
 anoncicada | tor@snehankekre.com | 868CDFF9579B0C648BFC319120013202CC2C06F8 | https | obfs4 | 
 ki | N/A | 86B2744A5E06BDC42086F56A670E929433BF5736 | N/A |  | 
@@ -1871,7 +1872,7 @@ Sr2Bridge4583 | hello from onionland | 8E03D1891AC7895420B8B9C3D8C83CBD406A8F25 
 DockerObfs4Bridge | no@email.com | 8E155853A1A8B626246D922E2FA6B33386DA2731 | settings | obfs4 | 
 ArcticMonkey | Vs <vs+tor@foldr.org> | 8E166772B25FFCF097E618DD4C74D95B50AF537F | https | obfs4 | 
 Anonymous | Anonymous | 8E2BD3C827455C8A67692310ED7E9E2D55224EB9 | settings | obfs4 | 
-anibaljr | anibaljr12389@gmail.com | 8E3227A69FB27D44E7063DA689849E1FC3CD606D | N/A | obfs4 | 
+anibaljr | anibaljr12389@gmail.com | 8E3227A69FB27D44E7063DA689849E1FC3CD606D | N/A |  | 
 Heisenberg2 | Heisenberg@example.com | 8E3856011560AC941D07A451425BE7BEE1365F08 | settings | obfs4 | 
 bwahahaha | Uu77bBt0eDko5iDrRNiXt2quIVPMNKvILk1eqJbAVk9e@posteo.ch | 8E38968C10FE1E1663A332A3122D82B7CCAEB18F | https | obfs4 | 
 Sr2Bridge4566 | hello from onionland | 8E3B2796BEE998775087531A3DCBAED226E79B43 | none | obfs4 | 
@@ -2266,6 +2267,7 @@ sulfuric | Random Person <internalsulphur AT protonmail.com> | ADA1D64BB021D0F09
 MyBridgeinSaxony | Volker_Klemm@gmx.de | ADA47305760EB318362E686E35D437737EA94DDB | none | obfs4 | 
 d8ae20725044 | void@evlstk.dev | ADB47E67BA4FF807326E7489BEFFAFB26330BF5E | settings | webtunnel | 
 RedTor | spam@redjoe.com | ADBB2F73C738D2EBE5D8AA31CD3196BDA0D2DE03 | none | webtunnel | 
+Unnamed | N/A | ADC085CDA95B3BE3F21C792E709A1C7EF9825274 | N/A | obfs3, obfs4 | 
 prafiles | prafiles@yahoo.com | ADC6F82A5F6B64FFD9AFB8B8A9F5C12F6AF334B8 | settings | obfs4 | 
 raphaelfr | N/A | ADDB4231DA48CCB5E671FB594D1B96C6CE3589A4 | telegram | obfs4 | 
 Sr2Bridge4583 | hello from onionland | ADE25494DBA6D42565CD2A528EB38CB4B18FEE49 | N/A | obfs4 | 
@@ -2333,6 +2335,7 @@ jonnyp500 | jonnyp500@gmail.com | B390298FFDDE455D297DFCF0F43B3C31654EDF30 | N/A
 salsa | gus@riseup.net | B3A66F98E2D4D94336B387B0DBD167AA8830A5B8 | settings | obfs4 | 
 ws04fmgn7lr | ws04fmgn7lr@temp.mailbox.org | B3B39E70BB76ABF49F6BAE4EE09EB4C841A7D498 | telegram | obfs4 | 
 Sr2Bridge4582 | hello from onionland | B3C4CCD9A17AA652CF943FA7B822A33C730D2A4C | N/A | obfs4 | 
+PrivateBridge | N/A | B3C736EA051202609EBD2D29ACD45A55198401D4 | N/A | obfs4 | 
 WolfordOutpost | 65432223@protonmail.com | B3D074B1B21D674A2613EC90E76AF6F30CC3B61E | telegram | obfs4 | 
 ki | N/A | B3D3006631D807C98E24D928340698C3419AA70C | settings |  | 
 Unnamed | br56(at)riseup(dot)net | B3D84C22FA85934103AB29121ABEF8C05E5A021D | settings | obfs4 | 
@@ -2743,7 +2746,7 @@ limettebridge | torrelay@limoneneis.de | D1A691921BF63E457F5B8505634DFFA177FB2FA
 ElfBarKonsument | elfbarkonsument@proton.me | D1B2ADB942E7C17B225E5CB0FE74B8FBBC4E1CDD | settings | obfs4 | 
 DockerObfs4Bridge | ericb@ericbarch.com | D1C4687F28B07F63F8DD0F41696287FEE78DC508 | settings | obfs4 | 
 Sr2Bridge4583 | hello from onionland | D1C81E552CF23F42513EAD15451AED8A9F9CECFB | N/A | obfs4 | 
-AtaturkDevrimleri | <address@email.com> | D1C9AEE7AF4DB493F470CBC54B7334267C4A2D38 | settings | obfs4 | 
+AtaturkDevrimleri | N/A | D1C9AEE7AF4DB493F470CBC54B7334267C4A2D38 | settings | obfs4 | 
 NotriddleWebtunnelF | <notriddle@protonmail.com> | D1F36ABDB72A4DF2C032660022C586A58BA1ABED | none | webtunnel | 
 Florence | p6wjszbqc@mozmail.com | D1FEEE6A4340A1C2EF0745E5965DD8D6CA311189 | settings | obfs4 | 
 Aramis | email:torix@protonmail.com url:https://torix-relays.org proof:uri-rsa hoster:vpshosting.com ciissversion:2 | D20172064D44D24CB883A2C0C6CD66D04E2DC158 | settings |  | 
@@ -3259,7 +3262,6 @@ dimsum | gus@riseup.net | FD0AB8983696371EC8248AB4FA479F2D86531F7F | settings | 
 wootwoot | <olokerunningtor at protonmail dot com> | FD2C9C90A1B477BB2BC40941E943A5320FB86D7B | settings | webtunnel | 
 rusbridge | rusbridge345@gmail.com | FD326B08A8C832CAEB708809ADB64393E6389EE8 | settings | obfs4 | 
 NFNbgMitte | info12@pm-ib.de | FD398F530BB0F84C11F35D3DF91FBFF0A247D9F4 | moat | obfs4 | 
-ki | N/A | FD4B196E5AE0CBC75CE28B23F7951AEC61FBE5AF | N/A |  | 
 PrivacySvcsOBFS130 | <obfsprox@privacysvcs.net> | FD8DE20FE343533AEA2A0A75FE84AC433300324B | settings | obfs4 | 
 Duskmarrow | N/A | FD8F0AD3E771D96AD388E2A172619D3E03EFAD17 | none | obfs4 | 
 ShinobiKage | email:r3bo0tbx1[]brokenbotnet.com url:https://relays.brokenbotnet.com proof:uri-familyid-ed25519 pgp:33727F5377D296C320AF704AB3BD6196E1CFBFB4 abuse:abuse[]brokenbotnet.com donationurl:https://brokenbot.net/donate mastodon:https://infosec.exchange/@r3bo0tbx1 ciissversion:3 | FD986C182E6F2797E2B87A31401866FAC8DD5B0F | settings | obfs4 | 
