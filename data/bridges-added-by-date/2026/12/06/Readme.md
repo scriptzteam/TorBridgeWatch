@@ -1,0 +1,4 @@
+| Nickname |  Contact | Hashed Fingerprint	| Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | BridgeDB Distributor | OR Addresses | Transports | BlockList |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|UxLinlan | N/A | 05B5D4B995993B332E4825A1AEB70D409F969240 | true | Running, V2Dir, Valid | 2026-12-06 03:44:07 | 2026-12-06 03:14:07 | 2026-12-06 03:27:57 | 0 | Tor 0.4.9.17 on Linux | 0.4.9.17 | recommended | true | N/A | 10.173.153.204:55270, [fd9f:2e19:3bcf::b1:a15a]:55270 |  | |
+|PieTie | hostmaster@pietie.de | C4CAF46353A742EBBF3EE97ED2AB8DBE8DF53C4B | true | Running, V2Dir, Valid | 2026-12-06 03:44:07 | 2026-12-06 00:44:07 | 2026-12-06 00:16:31 | 0 | Tor 0.4.9.15 on Linux | 0.4.9.15 | recommended | true | N/A | 10.43.131.146:56518, [fd9f:2e19:3bcf::27:1073]:56518 | obfs4 | |
