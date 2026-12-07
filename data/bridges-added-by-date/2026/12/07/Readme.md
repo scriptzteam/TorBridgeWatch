@@ -1,0 +1,3 @@
+| Nickname |  Contact | Hashed Fingerprint	| Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | BridgeDB Distributor | OR Addresses | Transports | BlockList |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Aramis | email:torix@protonmail.com url:https://torix-relays.org proof:uri-rsa hoster:vpshosting.com ciissversion:2 | 4A0FE048362E1629A6F6788569DA60969254316E | true | Running, V2Dir, Valid | 2026-12-07 01:42:52 | 2026-12-07 00:44:07 | 2026-12-07 00:13:49 | 0 | Tor 0.4.9.18 on Linux | 0.4.9.18 | recommended | true | N/A | 10.241.91.107:57937, [fd9f:2e19:3bcf::1f:63c3]:57937 | obfs4 | |
