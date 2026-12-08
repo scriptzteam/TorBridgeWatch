@@ -1,2 +1,4 @@
 | Nickname |  Contact | Hashed Fingerprint	| Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | BridgeDB Distributor | OR Addresses | Transports | BlockList |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|AmsterdamBridge | YOUR_EMAIL_ADDRESS | 6D269A32C57FEB521B4F5746975EC516BB7E70A4 | true | Running, V2Dir, Valid | 2026-12-08 12:43:01 | 2026-12-08 12:13:01 | 2026-12-08 12:02:29 | 0 | Tor 0.4.9.18 on Linux | 0.4.9.18 | recommended | true | N/A | 10.50.109.33:50642 | obfs4 | |
+|DockerObfs4Bridge | robmur1000@gmail.com | D47B0639A0753F16F73B0DA9845BAA3AF406FD91 | false | V2Dir, Valid | 2026-12-08 12:43:01 | 2026-12-08 07:12:55 | 2026-12-08 07:04:32 | 0 | Tor 0.4.9.9 on Linux | 0.4.9.9 | obsolete | false | N/A | 10.237.7.128:59892 | obfs4 | |
