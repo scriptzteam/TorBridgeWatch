@@ -1,0 +1,4 @@
+| Nickname |  Contact | Hashed Fingerprint	| Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | BridgeDB Distributor | OR Addresses | Transports | BlockList |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Unnamed | N/A | A9F5FFCDBA3C11B7B3DD2D456E2AFFA4E576B446 | false | V2Dir, Valid | 2026-12-11 09:55:47 | 2026-12-11 00:25:43 | 2026-12-10 23:21:24 | 0 | Tor 0.4.9.15 on Linux | 0.4.9.15 | recommended | true | N/A | 10.113.157.56:64610 | obfs3, obfs4 | |
+|DockerObfs4Bridge | webmaster@stuehler.net | C36FF96D4DFEC0EDFE48EE177104435D044A17C8 | true | Running, V2Dir, Valid | 2026-12-11 09:55:47 | 2026-12-11 05:55:47 | 2026-12-11 05:11:10 | 22528 | Tor 0.4.9.15 on Linux | 0.4.9.15 | recommended | true | N/A | 10.146.208.85:50419 | obfs4 | |
