@@ -1,0 +1,6 @@
+| Nickname |  Contact | Hashed Fingerprint	| Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | BridgeDB Distributor | OR Addresses | Transports | BlockList |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|ki | N/A | 26D5D276E3B9A9B8DCB902FB9E5DAFDF47469AAF | true | Running, V2Dir, Valid | 2026-12-21 00:00:57 | 2026-12-21 00:00:57 | 2026-12-20 23:42:50 | 0 | Tor 0.4.9.8 on Linux | 0.4.9.8 | obsolete | false | N/A | 10.109.195.242:59655 |  | |
+|ki | N/A | 780721B09B0B1863590FA2EDA58D41620AC9AA3B | true | Running, V2Dir, Valid | 2026-12-21 00:00:57 | 2026-12-21 00:00:57 | 2026-12-20 23:41:54 | 0 | Tor 0.4.9.8 on Linux | 0.4.9.8 | obsolete | false | N/A | 10.108.220.86:64219 |  | |
+|mktndn | mktndn@gmail.com | 922E292F7D2E800B88E6CB7F8AD4A34E740C49FD | true | Running, V2Dir, Valid | 2026-12-21 00:00:57 | 2026-12-21 00:00:57 | 2026-12-20 23:38:37 | 963584 | Tor 0.4.9.18 on Linux | 0.4.9.18 | recommended | true | N/A | 10.138.251.151:52579 | obfs4 | |
+|ki | N/A | 9631AF1EB0E3337AF0839461F13634FBD316A8F7 | true | Running, V2Dir, Valid | 2026-12-21 00:00:57 | 2026-12-21 00:00:57 | 2026-12-20 23:38:18 | 0 | Tor 0.4.9.8 on Linux | 0.4.9.8 | obsolete | false | N/A | 10.14.69.193:63702 |  | |
