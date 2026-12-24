@@ -1,0 +1,5 @@
+| Nickname |  Contact | Hashed Fingerprint	| Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | BridgeDB Distributor | OR Addresses | Transports | BlockList |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|ki | N/A | 9BEE390A4D718C62C01AF3D4EDE9846C8BB8D965 | true | Running, V2Dir, Valid | 2026-12-24 00:01:03 | 2026-12-24 00:01:03 | 2026-12-23 23:41:48 | 0 | Tor 0.4.9.8 on Linux | 0.4.9.8 | obsolete | false | N/A | 10.127.154.137:65062 |  | |
+|ki | N/A | 9C3663DE56379F88BD562C4122C55A507D8CDB9B | true | Running, V2Dir, Valid | 2026-12-24 00:01:03 | 2026-12-24 00:01:03 | 2026-12-23 23:38:15 | 0 | Tor 0.4.9.8 on Linux | 0.4.9.8 | obsolete | false | N/A | 10.116.193.214:58948 |  | |
+|ki | N/A | B46AF09258A8BADAB67BFED540EA53107F4F7635 | true | Running, V2Dir, Valid | 2026-12-24 00:01:03 | 2026-12-24 00:01:03 | 2026-12-23 23:41:00 | 0 | Tor 0.4.9.8 on Linux | 0.4.9.8 | obsolete | false | N/A | 10.214.65.62:50011 |  | |
