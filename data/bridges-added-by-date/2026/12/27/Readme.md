@@ -1,0 +1,3 @@
+| Nickname |  Contact | Hashed Fingerprint	| Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | BridgeDB Distributor | OR Addresses | Transports | BlockList |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|oopsiecookie | kluta1t4@4wrd.cc | CD3881794E5D7561365D827241C0B1A91DAC72B4 | true | Running, V2Dir, Valid | 2026-12-27 01:44:33 | 2026-12-27 00:14:33 | 2026-12-13 01:07:54 | 3605340 | Tor 0.4.9.18 on Linux | 0.4.9.18 | recommended | true | N/A | 10.149.182.222:55423, [fd9f:2e19:3bcf::73:c294]:55423 | obfs4 | |
