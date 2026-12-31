@@ -1,0 +1,3 @@
+| Nickname |  Contact | Hashed Fingerprint	| Running | Flags | Last Seen | First Seen | Last Restarted | Advertised Bandwidth | Platform | Version | Version Status | Recommended Version | BridgeDB Distributor | OR Addresses | Transports | BlockList |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|DockerObfs4Bridge | n.a.buchholz@gmail.com | 4A95FAE82CD13695A5F9857D36278F1125C1315A | true | Running, V2Dir, Valid | 2026-12-31 01:43:11 | 2026-12-31 00:13:10 | 2026-12-30 23:41:34 | 0 | Tor 0.4.9.15 on Linux | 0.4.9.15 | recommended | true | N/A | 10.230.182.106:51646 | obfs4 | |
